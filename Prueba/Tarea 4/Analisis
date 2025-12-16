@@ -1,0 +1,20 @@
+La siguiente funcion trabaja en 3 bloques principales. El principal que es por donde se pide el numero. El bloque ProcessNumber que se encarga del retorno del numero dependiendo de si es par o impar y el bloque de proceso iterativo, el cual se encarga de volver a pasar el numero como parametro a la misma funcion hasta que el numero sea 1 o menor.
+
+Los numeros tienden a reducirse a 1 en la mayoria de casos porque el programa funciona de tal forma que cuando el numero sea par se divida entre 2 ys i es impar se multiplique por 3 y se sume 1, pasa que, al final del paso impar, aunque el nomero crezca, se termina volviendo un numero par, y como la iteracion pide seguir hasta que el numero sea 1 o menos, entonces el proceso se repite una y otra vez.
+
+Por el momento no hay casos en los numeros naturales mayores a 0 en los cuales la funcion tienda a infinito, puesto que, como es una funcion decreciente en la mayoria de pasos termina tendiendo siempre a 1, al menos con los numeros naturales conocidos actualmente.
+
+Todo numero positivo mayor a 1 va a siempre tender a 1 con el uso de la funcion, la diferencia radica en la cantidad de pasos que se necesita para llegar a 1 (entre mas grande el numero mas pasos logicamente).
+
+Aunque el programa funciona de tal forma que muestra barras para ir midiendo los numeros y pasos, este colapsa cuando son muchos pasos o el numero es muy grande, pero en general todo funciona perfectamente.
+
+Los ejercicios resueltos en bucle de iteraciones:
+
+iterate(28) = 1
+iterate(98) = 1
+iterate(386) = 1
+iterate(3982) = 1
+iterate(6576) = 1
+iterate(252548) = 1
+
+todo numero puesto en la funcion entre las pruebas realizadas termina retornando 1
