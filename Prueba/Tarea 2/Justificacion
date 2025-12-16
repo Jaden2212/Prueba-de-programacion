@@ -1,0 +1,1 @@
+Considerando la tabla reviews con los valores mencionados en el campo rating. La manera mas eficiente es primero que nada tomar los datos, despues de eso se usaria un bucle para verificar cada uno de los datos e ir llevando cuenta para al final hacer una comparacion entre estos datos y ver cual posee mas, luego de eso se muestra cual posee mas 

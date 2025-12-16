@@ -1,0 +1,21 @@
+El código presentado consta de dos funciones principales y un bloque de ejecución principal. 
+
+La primera funcion usa el sistema Ackerman, es una
+función matemática recursiva con un crecimiento extremadamente rápido.
+
+La 2da funcion se utiliza para mostrar y graficar los resultados obtenidos
+
+Y la 3ra o funcion principal es la encargada de recolectar los datos y usar las otras 2 funciones
+
+entre las observaciones principales se encuentra que primeramente cuando la funcion llega a numeros bastantes grandes colapsa, ya que no es capaz de procesar el numero de recursiones, no he evualuado totalmente el limite que tiene la funcion, aunque el codigo es correcto, le hacen falta mejoras y pulir el sistema, capaz con mayor tiempo es posible obtener la solucion al error de que se colapse con numeros grandes.
+
+Para los siguientes valores pedidos en el test los resultados obtenidos fueron:
+
+F(0,14) = 15
+F(1,8) = 10
+F(2,11) = 25
+F(3,6) = 509
+F(3,8) = Colapso por el maximo de recursiones excedidas
+F(4,1) = Colapso por el maximo de recursiones excedidas
+F(4,2) = Colapso por el maximo de recursiones excedidas
+F(5,3) = Colapso por el maximo de recursiones excedidas

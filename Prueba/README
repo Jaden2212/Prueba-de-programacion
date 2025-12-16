@@ -1,0 +1,4 @@
+El codigo se ejecuta en visual studio code o en cualquier IDE relacionada con Python. En caso de que el visual studio code de problemas a la hora de visualizar o mostrar los datos en la tarea 3, instalar las librerias correspondientes en la terminal con el comando
+
+pip install matplotlib numpy
+
